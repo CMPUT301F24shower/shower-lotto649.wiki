@@ -2,10 +2,10 @@
 
 ## Team Members:
 * Isaac Vissers- ivissers
-* Gauravdeep Bachhal - ccid
-* Jason Gillanders - ccid
-* Vishit Soni- ccid
-* Ohm Panchal- ccid
+* Gauravdeep Bachhal - gbachhal
+* Jason Gillanders - jgilland
+* Vishit Soni- vsoni2
+* Ohm Panchal- opanchal
 ## Project Part 2 Deliverables
 1. [Product Backlog](https://github.com/orgs/CMPUT301F24shower/projects/2)
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
