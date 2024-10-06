@@ -4,7 +4,7 @@
 * Isaac Vissers- ivissers
 * Gauravdeep Bachhal - gbachhal
 * Jason Gillanders - jgilland
-* Vishit Soni- vsoni2
+* Vishit Soni- vishit
 * Ohm Panchal- opanchal
 ## Project Part 2 Deliverables
 1. [Product Backlog](https://github.com/orgs/CMPUT301F24shower/projects/2)
