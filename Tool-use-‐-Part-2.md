@@ -2,13 +2,13 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 Figma Screens:
 * Home
-* Account
+* Account (Gauravdeep)
 * New Events
    - View by Facility (Jason)
    - View by Event Type (Jason)
    - View Events (Jason)
-* Add Event
-* Event Details
+* Add Event (Vishit)
+* Event Details (Isaac)
 * Browse Profiles
 * Browse Facilities
 * Facilities Details
