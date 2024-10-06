@@ -4,9 +4,9 @@ Figma Screens:
 * Home
 * Account
 * New Events
-- View by Facility (Jason)
-- View by Event Type (Jason)
-- View Events (Jason)
+   - View by Facility (Jason)
+   - View by Event Type (Jason)
+   - View Events (Jason)
 * Add Event
 * Event Details
 * Browse Profiles
