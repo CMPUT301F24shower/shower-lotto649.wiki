@@ -8,4 +8,4 @@ Figma Screens:
 * Event Details
 * Browse Profiles
 * Browse Facilities
-* Facilities View
+* Facilities Details
