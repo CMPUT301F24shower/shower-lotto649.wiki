@@ -1,6 +1,6 @@
 Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
 
-Figma Screens:
+## Figma Screens:
 * Home
 * Account (Gauravdeep)
 * New Events
@@ -12,3 +12,18 @@ Figma Screens:
 * Browse Profiles (Isaac)
 * Browse Facilities
 * Facilities Details 
+
+## CRC Cards:
+### Data Classes
+* Event
+* User
+* Organizer
+* Admin
+* Facility
+* Event Type
+* QR Code
+### View Classes
+* Waiting List (ArrayAdapter)
+
+
+
