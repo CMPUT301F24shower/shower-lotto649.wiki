@@ -7,10 +7,10 @@
 * Vishit Soni- ccid
 * Ohm Panchal- ccid
 ## Project Part 2 Deliverables
-* [Product Backlog](https://github.com/orgs/CMPUT301F24shower/projects/2)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-* [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Object‐Oriented-Analysis-‐-CRC-Cards)
-
+1. [Product Backlog](https://github.com/orgs/CMPUT301F24shower/projects/2)
+2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+3. [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Object‐Oriented-Analysis-‐-CRC-Cards)
+4. [Tool Use - Part 2](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Tool-use-‐-Part-2)
 
 These were also included for the example project. Do we need them?
 * [Use Case Specifications](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Stories)
