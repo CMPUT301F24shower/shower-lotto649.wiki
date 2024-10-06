@@ -9,6 +9,6 @@ Figma Screens:
    - View Events (Jason)
 * Add Event (Vishit)
 * Event Details (Isaac)
-* Browse Profiles
+* Browse Profiles (Isaac)
 * Browse Facilities
-* Facilities Details
+* Facilities Details 
