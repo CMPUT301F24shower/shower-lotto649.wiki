@@ -11,7 +11,8 @@
 1. The set list of community centers will equal the set list of facilities, and each facility's profile should be created by its organizer according to US 02.01.03. So if the facility's organizer has not created its profile on the app, I don't think it should appear in the set list of the app. And for the administrator, since in the user stories they didn't ask the administrators to be able to add facilities, it won't be necessary to give them this ability. 
 2. It is not part of the requirement, but you can definitely do it if you think it is necessary and if you have enough time since it would certainly make it easier for users to find the activities that they would like to join. 
 3. I don't think we have any restrictions regarding how you should set roles. I will take a look into it and get back to you later. 
-4. Since they are both related to question 3,  please allow me to also look into it and get back to you later. You are also recommended to look into the discussion forum and see if there exists any answer there, and feel free to ask these questions in the discussion forum since it could be a quicker way.
+4. see below
+5. Since they are both related to question 3,  please allow me to also look into it and get back to you later. You are also recommended to look into the discussion forum and see if there exists any answer there, and feel free to ask these questions in the discussion forum since it could be a quicker way.
 6. Yes I believe so, since I believe the images that they are referring to are mostly the event poster images that organizers posted for the event and possibly the profile pictures. 
 7. I don't think it is in the requirements/user stories, but it would certainly make sense to have it since all of those events should have a QR code generated from it, as a result I would suggest you try to implement it once you finished all the other requirements and if you have enough time.
 
