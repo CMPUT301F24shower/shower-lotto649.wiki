@@ -1,13 +1,14 @@
 ### Event
 | **Responsibilities** | **Collaborators** |
 | -| - |
-| Stores title | None |
-| Stores location | |
-| Stores cost | |
-| Stores description | |
+| Stores title | QR Code|
+| Stores location (facility) | Organizer |
+| Stores cost | User |
+| Stores description | Facility |
 | Stores number of spots | |
 | Stores number of waiting list spots | |
 | Stores poster image | |
+| Stores QR code | |
 | Can generate QR code | |
 | Stores users on waiting list | |
 | Stores event type | |
@@ -27,9 +28,32 @@
 | **Responsibilities** | **Collaborators** |
 | -| - |
 | Stores name | None |
-| Stores address| |
+| Stores address | |
 | Stores image (maybe) | |
 | Stores all events at this location | |
 | Can create profile picture from name | |
 | Provides getters and setters to access and update fields | |
 | Can create profile picture from name | |
+
+### Admin
+| **Responsibilities** | **Collaborators** |
+| -| - |
+| Extends user class | User |
+| Extends organizer class | Organizer |
+
+### Organizer
+| **Responsibilities** | **Collaborators** |
+| -| - |
+| Extends user class | User |
+| Creates a facility | Facility |
+| Creates new events |  |
+| Generate QR code for event |  |
+
+### QrCode
+| **Responsibilities** | **Collaborators** |
+| -| - |
+| Can be generated based on hash of an event | Event |
+| Are scannable |  |
+| Links to event description and poster |  |
+| Can be deleted |  |
+
