@@ -1,3 +1,4 @@
+# Models
 ### Event
 | **Responsibilities** | **Collaborators** |
 | -| - |
@@ -56,4 +57,57 @@
 | Are scannable |  |
 | Links to event description and poster |  |
 | Can be deleted |  |
+
+# Controllers
+
+# Views
+### HomeView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### FindEventView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### EventView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### AccountView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### AddAccountView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### EditAccountView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### FacilitiesView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### ProfilesView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### AddEventView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### AddFacilityView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
 
