@@ -21,3 +21,15 @@
 | Stores phone number | |
 | Stores profile image | |
 | Provides getters and setters to access and update fields | |
+| Can create profile picture from name | |
+
+### Facility
+| **Responsibilities** | **Collaborators** |
+| -| - |
+| Stores name | None |
+| Stores address| |
+| Stores image (maybe) | |
+| Stores all events at this location | |
+| Can create profile picture from name | |
+| Provides getters and setters to access and update fields | |
+| Can create profile picture from name | |
