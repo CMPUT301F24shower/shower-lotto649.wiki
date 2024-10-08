@@ -29,12 +29,13 @@
 | **Responsibilities** | **Collaborators** |
 | -| - |
 | Stores name | None |
-| Stores address | |
-| Stores image (maybe) | |
-| Stores all events at this location | |
-| Can create profile picture from name | |
-| Provides getters and setters to access and update fields | |
-| Can create profile picture from name | |
+| Stores address |  |
+| Stores description (maybe) |  |
+| Stores image (maybe) |  |
+| Stores organizer |  |
+| Stores all events at this location |  |
+| Provides getters and setters to access and update fields |  |
+| Can provide a default image (maybe) |  |
 
 ### Admin
 | **Responsibilities** | **Collaborators** |
@@ -106,7 +107,17 @@
 | -| - |
 |  |  |
 
+### EditEventView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
 ### AddFacilityView
+| **Responsibilities** | **Collaborators** |
+| -| - |
+|  |  |
+
+### FacilityView
 | **Responsibilities** | **Collaborators** |
 | -| - |
 |  |  |
