@@ -1,6 +1,6 @@
-# CRC Cards in Table Format
+### **Model CRC Cards**
 
-| **Class**           | **Responsibilities**                                                                                                                                                     | **Collaborators**                                                                                                                                                           |
+| **Model**           | **Responsibilities**                                                                                                                                                     | **Collaborators**                                                                                                                                                           |
 |---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Entrant**         | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event Manager <br> - Notification System <br> - Profile Manager <br> - QR Code Manager <br> - Security Manager                                                           |
 | **Organizer**       | - Create/manage events. <br> - Upload/update event posters. <br> - Generate/store QR codes. <br> - View/manage entrants on waiting lists. <br> - Set limits for entrants. <br> - Send notifications to entrants. <br> - Select/replace entrants for events. <br> - View selected, cancelled, and final attendees. | - Event Manager <br> - Notification System <br> - QR Code Manager <br> - Entrant <br> - Profile Manager <br> - Map/Location Service                                        |
@@ -12,16 +12,7 @@
 | **Security Manager**| - Handle device-based identification for entrants. <br> - Ensure secure access without usernames/passwords.                                                                 | - Entrant <br> - Event Manager                                                                                                                                             |
 
 ---
-
-| **Area**                    | **Focus**                                                                                                                                                                                                 |
-|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Security & Authentication**| Ensure secure device-based identification for entrants (US 01.07.01). Protect data from vulnerabilities.                                                                                                 |
-| **Notification Preferences** | Allow entrants to manage notification opt-in/out (US 01.04.03). Ensure organizers respect these preferences.                                                                                              |
-| **Scalability of Event Management**| Handle large entrant numbers efficiently (US 02.03.01). Optimize waiting list management and real-time notifications.                                                                                   |
-| **Profile Data Management**  | Maintain consistency in profile updates, especially for optional phone numbers and deterministic profile picture generation (US 01.03.03).                                                                  |
-| **Admin Control**            | Ensure clear guidelines for administrators when removing sensitive data (events, profiles, images, QR codes) to avoid accidental or malicious loss (US 03.x).                                              |
-
-
+                                                                                                                                                                                               
 ### **Controllers CRC Cards**
 
 | **Controller**           | **Responsibilities**                                                                                                                                                          | **Collaborators**                                                                                                                        |
