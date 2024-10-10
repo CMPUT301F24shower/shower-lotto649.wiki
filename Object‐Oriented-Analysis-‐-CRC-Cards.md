@@ -4,21 +4,21 @@
 | - | - |
 | Stores title | None |
 | Stores location (facility) | Facility |
-| Stores cost | User |
+| Stores cost | Entrant |
 | Stores description | Facility, Organizer|
 | Stores number of spots | Organizer |
 | Stores number of waiting list spots | |
 | Stores poster image | Organizer |
 | Stores QR code | QrCode |
 | Can generate QR code | QrCode |
-| Stores users on the waiting list | User, Organizer |
+| Stores Entrants on the waiting list | Entrant, Organizer |
 | Stores event type | Facility, Organizer |
 | Provides getters and setters to access and update fields | |
 
-### User
+### Entrant
 | **Responsibilities** | **Collaborators** |
-| -| - |
-| Stores userID | Event |
+| - | - |
+| Stores EntrantID | Event |
 | Stores name | Event |
 | Stores email | Event |
 | Stores phone number | Event |
@@ -28,7 +28,7 @@
 
 ### Facility
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 | Stores name | Event |
 | Stores address | Event |
 | Stores description (maybe) |  |
@@ -40,24 +40,24 @@
 
 ### Admin
 | **Responsibilities** | **Collaborators** |
-| -| - |
-| Extends user class | User |
+| - | - |
+| Extends Entrant class | Entrant |
 | Extends organizer class | Organizer |
 
 ### Organizer
 | **Responsibilities** | **Collaborators** |
-| -| - |
-| Extends user class | User |
+| - | - |
+| Extends Entrant class | Entrant |
 | Creates a facility | Facility |
-| Creates new events |  |
-| Generate QR code for event |  |
+| Creates new events | Event |
+| Generate QR code for event | QrCode |
 
 ### QrCode
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 | Can be generated based on hash of an event | Event |
 | Are scannable |  |
-| Links to event description and poster |  |
+| Links to event description and poster | Event |
 | Can be deleted |  |
 
 # Controllers
@@ -65,61 +65,60 @@
 # Views
 ### HomeView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### FindEventView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### EventView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### AccountView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### AddAccountView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### EditAccountView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### FacilitiesView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### ProfilesView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### AddEventView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### EditEventView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### AddFacilityView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
 
 ### FacilityView
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 |  |  |
-
