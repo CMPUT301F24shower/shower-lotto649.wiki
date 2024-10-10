@@ -124,3 +124,29 @@
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
+
+
+# CRC Cards in Table Format
+
+| **Class**           | **Responsibilities**                                                                                                                                                     | **Collaborators**                                                                                                                                                           |
+|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Entrant**         | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event Manager <br> - Notification System <br> - Profile Manager <br> - QR Code Manager <br> - Security Manager                                                           |
+| **Organizer**       | - Create/manage events. <br> - Upload/update event posters. <br> - Generate/store QR codes. <br> - View/manage entrants on waiting lists. <br> - Set limits for entrants. <br> - Send notifications to entrants. <br> - Select/replace entrants for events. <br> - View selected, cancelled, and final attendees. | - Event Manager <br> - Notification System <br> - QR Code Manager <br> - Entrant <br> - Profile Manager <br> - Map/Location Service                                        |
+| **Administrator**   | - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images.                                                       | - Event Manager <br> - Profile Manager <br> - Image Manager <br> - QR Code Manager <br> - Facility Manager                                                                  |
+| **Event Manager**   | - Manage event creation, deletion, updates. <br> - Handle waiting lists, participant selection/replacement. <br> - Store event posters/media.                               | - Organizer <br> - Entrant <br> - Notification System <br> - QR Code Manager                                                                                               |
+| **Notification System** | - Send notifications for event outcomes (selected, declined, replaced). <br> - Manage opt-in/opt-out preferences for notifications.                                      | - Entrant <br> - Organizer <br> - Event Manager                                                                                                                            |
+| **Profile Manager** | - Manage entrant profiles (creation, updates, removal). <br> - Handle profile picture management (upload, remove, deterministic generation).                                 | - Entrant <br> - Administrator <br> - Image Manager                                                                                                                        |
+| **QR Code Manager** | - Generate unique QR codes for events. <br> - Store/remove QR code data in database.                                                                                        | - Organizer <br> - Entrant <br> - Administrator                                                                                                                            |
+| **Security Manager**| - Handle device-based identification for entrants. <br> - Ensure secure access without usernames/passwords.                                                                 | - Entrant <br> - Event Manager                                                                                                                                             |
+
+---
+
+# Recommendations and Focus Areas
+
+| **Area**                    | **Focus**                                                                                                                                                                                                 |
+|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Security & Authentication**| Ensure secure device-based identification for entrants (US 01.07.01). Protect data from vulnerabilities.                                                                                                 |
+| **Notification Preferences** | Allow entrants to manage notification opt-in/out (US 01.04.03). Ensure organizers respect these preferences.                                                                                              |
+| **Scalability of Event Management**| Handle large entrant numbers efficiently (US 02.03.01). Optimize waiting list management and real-time notifications.                                                                                   |
+| **Profile Data Management**  | Maintain consistency in profile updates, especially for optional phone numbers and deterministic profile picture generation (US 01.03.03).                                                                  |
+| **Admin Control**            | Ensure clear guidelines for administrators when removing sensitive data (events, profiles, images, QR codes) to avoid accidental or malicious loss (US 03.x).                                              |
