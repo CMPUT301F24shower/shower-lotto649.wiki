@@ -26,6 +26,7 @@
 | Provides getters and setters to access and update fields | |
 | Can create profile picture from name | None |
 
+
 ### Facility
 | **Responsibilities** | **Collaborators** |
 | - | - |
@@ -37,6 +38,7 @@
 | Stores all events at this location | Event |
 | Provides getters and setters to access and update fields |  |
 | Can provide a default image (maybe) |  |
+| Can scan Qr Code for Events | QrCode |
 
 ### Admin
 | **Responsibilities** | **Collaborators** |
