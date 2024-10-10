@@ -18,12 +18,13 @@
 ### User
 | **Responsibilities** | **Collaborators** |
 | -| - |
-| Stores name | None |
-| Stores email | |
-| Stores phone number | |
-| Stores profile image | |
+| Stores userID | Event |
+| Stores name | Event |
+| Stores email | Event |
+| Stores phone number | Event |
+| Stores profile image | None |
 | Provides getters and setters to access and update fields | |
-| Can create profile picture from name | |
+| Can create profile picture from name | None |
 
 ### Facility
 | **Responsibilities** | **Collaborators** |
