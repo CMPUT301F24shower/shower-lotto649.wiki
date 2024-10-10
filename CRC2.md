@@ -34,7 +34,7 @@
 |-|-|-|
 | **HomeView**|-|-|
 | **ProfileView** | - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers.| - Entrant <br> - Notification |
-| **AddEditProfileView** | - Display profile details. <br> - Add/Edit profile. <br> - Delete profile. | - profile |
+| **AddEditProfileView** | - Display profile details. <br> - Add/Edit profile. <br> - Delete profile. | - Entrant <br> - Organizer |
 | **WaitingListView** | - Display waiting list for events. | - Event <br> - Organizer |
 | **InvitationResponseFragment** | - Display event invitation status.<br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
 | **FindEventView** | - Show a list of users events. <br> - Display event statistics, waiting lists. | - Event <br> - Entrant <br> - Organizer |
