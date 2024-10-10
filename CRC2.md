@@ -9,7 +9,7 @@
 | **Facility** | - Store name, address, and description. <br> - Store organizer info. <br> - Manage events taking place at this facility. <br> - Scan QR codes for events at the facility. | - Event <br> - Organizer <br> - QR Code |
 | **Event Manager** | - Manage event creation, deletion, updates. <br> - Handle waiting lists, participant selection/replacement. <br> - Store event posters/media. | - Organizer <br> - Entrant <br> - Notification System <br> - QR Code |
 | **Notification System** | - Send notifications for event outcomes (selected, declined, replaced). <br> - Manage opt-in/opt-out preferences for notifications. | - Entrant <br> - Organizer <br> - Event |
-| **QRCode** | - Generate unique QR codes for events. <br> - Store/remove QR code data in database. | - Event <br> - Organizer <br> - Entrant <br> - Administrator |
+| **QRCode** | - Generate unique QR codes for events. <br> - Scan QR Code to bring you to the event <br> - Store/remove QR code data in database. | - Event <br> - Organizer <br> - Entrant <br> - Administrator |
 | **Security Manager**| - Handle device-based identification for entrants. <br> - Ensure secure access without usernames/passwords. | - Entrant <br> - Event |
 
 ---
