@@ -1,5 +1,7 @@
 # Models
+
 ### Event
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Stores title | None |
@@ -16,6 +18,7 @@
 | Provides getters and setters to access and update fields | |
 
 ### Entrant
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Stores EntrantID | Event |
@@ -23,11 +26,12 @@
 | Stores email | Event |
 | Stores phone number | Event |
 | Stores profile image | None |
+| Notification preference | Notification |
 | Provides getters and setters to access and update fields | |
 | Can create profile picture from name | None |
 
-
 ### Facility
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Stores name | Event |
@@ -41,12 +45,14 @@
 | Can scan Qr Code for Events | QrCode |
 
 ### Admin
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Extends Entrant class | Entrant |
 | Extends organizer class | Organizer |
 
 ### Organizer
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Extends Entrant class | Entrant |
@@ -55,6 +61,7 @@
 | Generate QR code for event | QrCode |
 
 ### QrCode
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 | Can be generated based on hash of an event | Event |
@@ -62,91 +69,104 @@
 | Links to event description and poster | Event |
 | Can be deleted |  |
 
+### Notifaction
+
+| **Responsibilities** | **Collaborators** |
+| - | - |
+| Send notification about lotery outcome | Event, Entrant, Organizer |
+| Nofity entrants | Event, Entrant, Organizer |
+
 # Controllers
 
+### Eventcontroler
+
+| **Responsibilities** | **Collaborators** |
+| - | - |
+| Stores Events | Event, FindEventView |
+| Stores MyEvents | Event, HomeView |
+| Search events | Event, FindEventView |
+| View event | Event, EventView |
+| Add/Edit Event  | Event, AddEventView, EditEventView |
+| Add/Edit poster image | Event, AddEventView, EditEventView |
+| Provides getters and setters to access and update fields | |
+
+### Profilecontorler
+
+| **Responsibilities** | **Collaborators** |
+| - | - |
+| View profile | Entrant, Orangizer, EventView |
+| Store profiles | Entrant, Orangizer, ProfilesView |
+| Stores MyEvents | Event, HomeView |
+| Add/Edit profile  | Entrant, AddProfileView, EditProfileView |
+| Add/Edit profile image | Entrant, AddProfileView, EditProfileView |
+| Remove profile image | Entrant, AddProfileView, EditProfileView |
+| Provides getters and setters to access and update fields | |
+
+### Admincontorler
+
+| **Responsibilities** | **Collaborators** |
+| - | - |
+| Store profiles | Entrant, Orangizer, ProfilesView |
+|  |  |
+
 # Views
+
 ### HomeView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### FindEventView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### EventView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
-### AccountView
+### ProfileView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
-### AddAccountView
-| **Responsibilities** | **Collaborators** |
-| - | - |
-|  |  |
+### AddEditProfileView
 
-### EditAccountView
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### FacilitiesView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### ProfilesView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
-### AddEventView
-| **Responsibilities** | **Collaborators** |
-| - | - |
-|  |  |
+### AddEditEventView
 
-### EditEventView
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### AddFacilityView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
 
 ### FacilityView
+
 | **Responsibilities** | **Collaborators** |
 | - | - |
 |  |  |
-
-
-# CRC Cards in Table Format
-
-| **Class**           | **Responsibilities**                                                                                                                                                     | **Collaborators**                                                                                                                                                           |
-|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Entrant**         | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event Manager <br> - Notification System <br> - Profile Manager <br> - QR Code Manager <br> - Security Manager                                                           |
-| **Organizer**       | - Create/manage events. <br> - Upload/update event posters. <br> - Generate/store QR codes. <br> - View/manage entrants on waiting lists. <br> - Set limits for entrants. <br> - Send notifications to entrants. <br> - Select/replace entrants for events. <br> - View selected, cancelled, and final attendees. | - Event Manager <br> - Notification System <br> - QR Code Manager <br> - Entrant <br> - Profile Manager <br> - Map/Location Service                                        |
-| **Administrator**   | - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images.                                                       | - Event Manager <br> - Profile Manager <br> - Image Manager <br> - QR Code Manager <br> - Facility Manager                                                                  |
-| **Event Manager**   | - Manage event creation, deletion, updates. <br> - Handle waiting lists, participant selection/replacement. <br> - Store event posters/media.                               | - Organizer <br> - Entrant <br> - Notification System <br> - QR Code Manager                                                                                               |
-| **Notification System** | - Send notifications for event outcomes (selected, declined, replaced). <br> - Manage opt-in/opt-out preferences for notifications.                                      | - Entrant <br> - Organizer <br> - Event Manager                                                                                                                            |
-| **Profile Manager** | - Manage entrant profiles (creation, updates, removal). <br> - Handle profile picture management (upload, remove, deterministic generation).                                 | - Entrant <br> - Administrator <br> - Image Manager                                                                                                                        |
-| **QR Code Manager** | - Generate unique QR codes for events. <br> - Store/remove QR code data in database.                                                                                        | - Organizer <br> - Entrant <br> - Administrator                                                                                                                            |
-| **Security Manager**| - Handle device-based identification for entrants. <br> - Ensure secure access without usernames/passwords.                                                                 | - Entrant <br> - Event Manager                                                                                                                                             |
-
----
-
-# Recommendations and Focus Areas
-
-| **Area**                    | **Focus**                                                                                                                                                                                                 |
-|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Security & Authentication**| Ensure secure device-based identification for entrants (US 01.07.01). Protect data from vulnerabilities.                                                                                                 |
-| **Notification Preferences** | Allow entrants to manage notification opt-in/out (US 01.04.03). Ensure organizers respect these preferences.                                                                                              |
-| **Scalability of Event Management**| Handle large entrant numbers efficiently (US 02.03.01). Optimize waiting list management and real-time notifications.                                                                                   |
-| **Profile Data Management**  | Maintain consistency in profile updates, especially for optional phone numbers and deterministic profile picture generation (US 01.03.03).                                                                  |
-| **Admin Control**            | Ensure clear guidelines for administrators when removing sensitive data (events, profiles, images, QR codes) to avoid accidental or malicious loss (US 03.x).                                              |
