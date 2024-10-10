@@ -32,7 +32,7 @@
 ### **Views CRC Cards**
 
 | **View**                   | **Responsibilities**                                                                                                                 | **Collaborators**                                                                                                 |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+|-|-|-|
 | **EntrantProfileView**      | - Display entrant's personal information (name, email, phone, profile picture).<br> - Allow updating profile details.                | - EntrantModel <br> - ProfileModel                                                                                 |
 | **EntrantWaitingListView**  | - Display waiting list for events.<br> - Allow entrants to join or leave the waiting list.                                             | - EventModel <br> - EntrantModel                                                                                   |
 | **EventDetailsView**        | - Display event details after scanning a QR code.<br> - Show event poster and description.                                            | - EventModel <br> - QRCodeModel                                                                                    |
