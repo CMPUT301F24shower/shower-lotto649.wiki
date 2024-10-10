@@ -150,3 +150,16 @@
 | **Scalability of Event Management**| Handle large entrant numbers efficiently (US 02.03.01). Optimize waiting list management and real-time notifications.                                                                                   |
 | **Profile Data Management**  | Maintain consistency in profile updates, especially for optional phone numbers and deterministic profile picture generation (US 01.03.03).                                                                  |
 | **Admin Control**            | Ensure clear guidelines for administrators when removing sensitive data (events, profiles, images, QR codes) to avoid accidental or malicious loss (US 03.x).                                              |
+
+
+
+Controller | Responsibilities | Collaborators
+-- | -- | --
+EntrantController | - Handle entrant registration and waiting list management. - Accept/decline event invitations. - Update entrant profiles. - Handle QR code scanning for event details. | - EntrantModel  - EventModel  - NotificationSystem  - ProfileModel  - QRCodeManager
+OrganizerController | - Manage event creation, updates, and deletion. - Generate and store event QR codes. - View/manage waiting list and participants. - Send notifications. | - EventModel  - QRCodeManager  - NotificationSystem  - EntrantModel  - ProfileModel
+AdminController | - Handle administrative tasks like removing events, profiles, and images. - Browse the event and profile lists. - Remove policy-violating content (QR codes, facilities). | - EventModel  - ProfileModel  - QRCodeManager  - FacilityModel
+EventController | - Manage event life cycle (create, update, delete). - Handle event posters and waiting lists. - Replace participants if they decline invitations. | - EventModel  - NotificationSystem  - EntrantModel
+NotificationController | - Send notifications for event status (selected, declined, replaced). - Manage notification preferences. - Allow users to opt in/out of receiving notifications. | - NotificationSystem  - EntrantModel  - OrganizerModel
+ProfileController | - Manage profile creation, updates, and picture management (upload, remove, generate deterministically). | - ProfileModel  - ImageManager
+QRCodeController | - Generate and manage QR codes for events. - Store and delete hashed QR codes. - Handle QR code scanning for event sign-up. | - EventModel  - EntrantModel  - QRCodeManager
+SecurityController | - Handle device-based identification and authentication. - Ensure secure access for entrants without needing passwords. | - EntrantModel  - SecurityModel
