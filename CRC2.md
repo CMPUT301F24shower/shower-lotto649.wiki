@@ -33,7 +33,7 @@
 | **View** | **Responsibilities** | **Collaborators** |
 |-|-|-|
 | **HomeView**|-|-|
-| **ProfilesView** | - Display profiles. <br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers. <br> - Delete profiles. | - Admin <br> - Notification |
+| **ProfilesView** | - Display profiles. <br> - Allow updating profile details. <br> - Delete profiles. | - Admin <br> - Notification |
 | **ProfileView** | - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers.| - Entrant <br> - Notification |
 | **AddEditProfileView** | - Display profile details. <br> - Add/Edit profile. <br> - Delete profile. | - Entrant <br> - Organizer |
 | **WaitingListView** | - Display waiting list for events. | - Event <br> - Organizer |
