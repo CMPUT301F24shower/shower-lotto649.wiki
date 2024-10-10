@@ -1,18 +1,18 @@
 # Models
 ### Event
 | **Responsibilities** | **Collaborators** |
-| -| - |
+| - | - |
 | Stores title | QR Code|
 | Stores location (facility) | Organizer |
 | Stores cost | User |
 | Stores description | Facility |
-| Stores number of spots | |
-| Stores number of waiting list spots | |
-| Stores poster image | |
-| Stores QR code | |
-| Can generate QR code | |
-| Stores users on waiting list | |
-| Stores event type | |
+| Stores number of spots | Organizer |
+| Stores number of waiting list spots | Organizer |
+| Stores poster image | Organizer |
+| Stores QR code | QrCode |
+| Can generate QR code | QrCode |
+| Stores users on the waiting list | User |
+| Stores event type | Organizer |
 | Provides getters and setters to access and update fields | |
 
 ### User
