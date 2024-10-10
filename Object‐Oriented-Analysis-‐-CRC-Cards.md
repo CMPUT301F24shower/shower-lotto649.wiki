@@ -2,17 +2,17 @@
 ### Event
 | **Responsibilities** | **Collaborators** |
 | - | - |
-| Stores title | QR Code|
-| Stores location (facility) | Organizer |
+| Stores title | None |
+| Stores location (facility) | Facility |
 | Stores cost | User |
-| Stores description | Facility |
+| Stores description | Facility, Organizer|
 | Stores number of spots | Organizer |
-| Stores number of waiting list spots | Organizer |
+| Stores number of waiting list spots | |
 | Stores poster image | Organizer |
 | Stores QR code | QrCode |
 | Can generate QR code | QrCode |
-| Stores users on the waiting list | User |
-| Stores event type | Organizer |
+| Stores users on the waiting list | User, Organizer |
+| Stores event type | Facility, Organizer |
 | Provides getters and setters to access and update fields | |
 
 ### User
@@ -29,12 +29,12 @@
 ### Facility
 | **Responsibilities** | **Collaborators** |
 | -| - |
-| Stores name | None |
-| Stores address |  |
+| Stores name | Event |
+| Stores address | Event |
 | Stores description (maybe) |  |
-| Stores image (maybe) |  |
-| Stores organizer |  |
-| Stores all events at this location |  |
+| Stores image (maybe) | None |
+| Stores organizer | Organizer |
+| Stores all events at this location | Event |
 | Provides getters and setters to access and update fields |  |
 | Can provide a default image (maybe) |  |
 
