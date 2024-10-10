@@ -17,14 +17,14 @@
 
 | **Controller** | **Responsibilities** | **Collaborators** |
 |-|-|-|
-| **EntrantController** | - Handle entrant registration and waiting list management.<br> - Accept/decline event invitations.<br> - Update entrant profiles.<br> - Handle QR code scanning for event details. | - Entrant <br> - Event <br> - NotificationSys <br> - QRCode |
+| **EntrantController** | - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update entrant profiles. <br> - Handle QR code scanning for event details. | - Entrant <br> - Event <br> - NotificationSys <br> - QRCode |
 | **OrganizerController** | - Manage event creation, updates, and deletion.<br> - Generate and store event QR codes.<br> - View/manage waiting list and participants.<br> - Send notifications. | - Event <br> - QRCode <br> - NotificationSys <br> - Entrant |
 | **AdminController** | - Handle administrative tasks like removing events, profiles, and images.<br> - Browse the event and profile lists.<br> - Remove policy-violating content (QR codes, facilities). | - Event <br> - QRCode <br> - Facility |
 | **EventController** | - Manage event life cycle (create, update, delete).<br> - Handle event posters and waiting lists.<br> - Replace participants if they decline invitations. | - Event <br> - NotificationSys <br> - Entrant |
 | **NotificationController**| - Send notifications for event status (selected, declined, replaced).<br> - Manage notification preferences. <br> - Allow users to opt in/out of receiving notifications. | - NotificationSys <br> - Entrant <br> - Organizer |
 | **ProfileController** | - Manage profile creation, updates, and picture management (upload, remove, generate deterministically). | - Profile <br> - Image |
-| **QRCodeController** | - Generate and manage QR codes for events.<br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode |
-| **SecurityController** | - Handle device-based identification and authentication.<br> - Ensure secure access for entrants without needing passwords. | - Entrant <br> - Security |
+| **QRCodeController** | - Generate and manage QR codes for events. <br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode |
+| **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - Entrant <br> - Security |
 
 ---
 
@@ -32,13 +32,18 @@
 
 | **View** | **Responsibilities** | **Collaborators** |
 |-|-|-|
-| **EntrantProfileView** | - Display entrant's personal information (name, email, phone, profile picture).<br> - Allow updating profile details. | - Entrant |
-| **EntrantWaitingListView** | - Display waiting list for events.<br> - Allow entrants to join or leave the waiting list. | - Event <br> - Entrant |
-| **EventDetailsView** | - Display event details after scanning a QR code.<br> - Show event poster and description. | - Event <br> - QRCode |
-| **NotificationSettingsView**| - Display and manage notification preferences.<br> - Opt in/out of receiving notifications from organizers. | - Notification |
-| **InvitationResponseView** | - Display event invitation status.<br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
-| **OrganizerDashboardView** | - Show a list of events created by the organizer.<br> - Display event statistics, waiting lists, and maps of entrant sign-ups. | - Event <br> - Organizer <br> - MapService |
-| **AdminDashboardView** | - Display list of all events, profiles, and images.<br> - Provide interface for removing inappropriate content (events, profiles). | - Event |
-| **QRCodeScanView** | - Interface for scanning QR codes to view event details or sign up. | - QRCode <br> - Event |
+| **HomeView**|-|-|
+| **ProfileView** | - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers.| - Entrant <br> - Notification |
+| **AddEditProfileView** | - Display profile details. <br> - Add/Edit profile. <br> - Delete profile. | - profile |
+| **WaitingListView** | - Display waiting list for events. | - Event <br> - Organizer |
+| **InvitationResponseFragment** | - Display event invitation status.<br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
+| **FindEventView** | - Show a list of users events. <br> - Display event statistics, waiting lists. | - Event <br> - Entrant <br> - Organizer |
+| **EventView** | - Display event details. <br> - Show event poster and description. <br> - Maps of entrant sign-ups if organizer for event | - Event <br> - Organizer <br> - QRCode |
+| **AddEditEventView** | - Display event details. <br> - Add/Edit events. <br> - Delete Events. | - Event |
+| **AdminDashboardView** | - Display list of all events, profiles, and images. <br> - Provide interface for removing inappropriate content (events, profiles). | - Event |
+| **FacilitiesView** | - Display facility loction and number of active events. | - Facility |
+| **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
+| **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
+| **QRCodeScanFragment** | - Interface for scanning QR codes to view event details or sign up. | - QRCode <br> - Event |
 
 ---
