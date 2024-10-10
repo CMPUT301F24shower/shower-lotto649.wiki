@@ -13,8 +13,6 @@
 
 ---
 
-# Recommendations and Focus Areas
-
 | **Area**                    | **Focus**                                                                                                                                                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Security & Authentication**| Ensure secure device-based identification for entrants (US 01.07.01). Protect data from vulnerabilities.                                                                                                 |
@@ -53,20 +51,3 @@
 | **QRCodeScanView**          | - Interface for scanning QR codes to view event details or sign up.                                                                   | - QRCodeManager <br> - EventModel                                                                                  |
 
 ---
-
-### Additional Explanation
-
-#### **Controllers**:
-Controllers are responsible for handling requests from the user (such as joining an event, updating a profile, or generating a QR code). They collaborate with models (where the data is managed) to process the logic and instruct the appropriate view to render content.
-
-- **EntrantController**: Manages all entrant-related actions such as joining/leaving waiting lists, updating profiles, and responding to invitations.
-- **OrganizerController**: Handles the creation and management of events, viewing entrant lists, and sending notifications to entrants.
-- **AdminController**: Provides administrative functionality like removing inappropriate events, profiles, and facilities.
-- **NotificationController**: Manages notifications related to event participation and ensures entrants can manage their preferences.
-
-#### **Views**:
-Views are responsible for rendering the data to the users in a clear and interactive way.
-
-- **EntrantProfileView**: Displays the entrant’s profile information and allows for updates.
-- **EventDetailsView**: Shows detailed information about events, especially after scanning a QR code.
-- **OrganizerDashboardView**: Provides a dashboard where organizers can manage events and see entrant data.
