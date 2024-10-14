@@ -27,7 +27,7 @@
 | **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - User <br> - ProfileView <br> - AddEditProfileView|
 | **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment |
 | **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer <br> - MapView |
-| **NavController** | - Manage navigation between views. | - HomeView <br> - EventsView <br> - ProfileView <br> - QRCodeScanView <br> - MapView |
+| **NavController** | - Manage navigation between views. | - User <br> - HomeView <br> - EventsView <br> - QRCodeScanView <br> - MapView <br> - ProfileView |
 
 ---
 
