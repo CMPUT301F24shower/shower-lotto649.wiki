@@ -19,14 +19,14 @@
 |-|-|-|
 | **EntrantController** | - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update entrant profiles. <br> - Handle QR code scanning for event details. | - Entrant <br> - Event <br> - NotificationSys <br> - QRCode <br> - ProfileView <br> - AddEditProfile <br> - FindEventView <br> - EventView |
 | **OrganizerController** | - Manage event creation, updates, and deletion.<br> - Generate and store event QR codes.<br> - View/manage waiting list and participants.<br> - Send notifications. <br> - Manage organizer profile. | - Event <br> - QRCode <br> - NotificationSys <br> - Organizer <br> - FindEventView <br> - EventView <br> - AddEditEvent <br> - ProfileView <br> - AddEditProfile <br> - WaitingListView|
-| **AdminController** | - Handle administrative tasks like removing events, profiles, and images.<br> - Browse the event and profile lists.<br> - Remove policy-violating content (QR codes, facilities). | - Event <br> - QRCode <br> - Facility <br> - Admin <br> - AdminDashboardView <br> - ProfilesView <br> - ProfileView <br> - AddEditProfileView <br> - FindEventView <br> - AddEditEventView <br> - FacilitiesView <br> - FacilityView <br> - AddEditFacilityView <br> - QRCodeScanFragment |
+| **AdminController** | - Handle administrative tasks like removing events, profiles, and images.<br> - Browse the event and profile lists.<br> - Remove policy-violating content (QR codes, facilities). | - Event <br> - QRCode <br> - Facility <br> - Admin <br> - AdminDashboardView <br> - ProfilesView <br> - ProfileView <br> - AddEditProfileView <br> - FindEventView <br> - AddEditEventView <br> - FacilitiesView <br> - FacilityView <br> - AddEditFacilityView <br> - QRCodeScanView |
 | **EventController** | - Manage event life cycle (create, update, delete). <br> - Manage event details (availibility, join status, selection status) <br> - Handle event posters and waiting lists.<br> - Replace participants if they decline invitations. | - Event <br> - NotificationSys <br> - Entrant <br> - Organizer <br> - FindEventView <br> - EventView <br> - AddEditEventView <br> - FacilityView |
 | **FacilityController** | - Manage facility life (create, update, delete). | - Facility <br> - Organizer <br> - FacilitiesView <br> - FacilityView <br> - AddEditFacilityView|
 | **NotificationController**| - Send notifications for event status (selected, declined, replaced).<br> - Manage notification preferences. <br> - Allow users to opt in/out of receiving notifications. | - NotificationSys <br> - Entrant <br> - Organizer <br> - InvitationResponseFragment |
-| **QRCodeController** | - Generate and manage QR codes for events. <br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode <br> - QRCodeScanFragment|
+| **QRCodeController** | - Generate and manage QR codes for events. <br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode <br> - QRCodeScanView|
 | **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - User <br> - ProfileView <br> - AddEditProfileView|
 | **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment | 
-| **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer |
+| **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer <br> - MapView |
 
 ---
 
@@ -49,6 +49,6 @@
 | **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
 | **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
 | **MapView** |- Disply maps of entrant sign-ups  for event | - Event <br> - Entrant <br> - Organizer |
-| **QRCodeScanFragment** | - Interface for scanning QR codes to view event details or sign up. | - QRCode <br> - Event |
+| **QRCodeScanView** | - Interface for scanning QR codes to view event details or sign up. <br> Display QRCodes for event | - QRCode <br> - Event |
 
 ---
