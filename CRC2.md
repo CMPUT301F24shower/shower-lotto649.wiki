@@ -24,7 +24,7 @@
 |-|-|
 | - General user class used to implement Entrant, Organizer, and Admin interfaces. <br> - Manage user authentication and registration. <br> - Manage account settings. <br> - Handle device-based identification. <br> - Ensure secure access without usernames/passwords | - Entrant <br> - Organizer <br> - Admin |
 
-#### **Event**
+#### ***Event***
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
