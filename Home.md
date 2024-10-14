@@ -14,9 +14,3 @@
 
 ## Other pages
 1. [Design Decision](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Design-Decisions)
-
-These were also included for the example project. Do we need them?
-* [Use Case Specifications](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Stories)
-* [Glossary](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Glossary)
-* [Work Distribution](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Work-Distribution#part2)
-* [Project Timeline / Release Plan](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Project-Timeline---Release-Plan)
