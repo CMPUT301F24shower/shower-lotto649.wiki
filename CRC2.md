@@ -2,7 +2,7 @@
 
 | **Model** | **Responsibilities** | **Collaborators** |
 |-|-|-|
-####| **Entrant** | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event <br> - NotificationSys <br> - QRCode |
+| #### **Entrant** | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event <br> - NotificationSys <br> - QRCode |
 | **Organizer** | - Create/manage events. <br> - Upload/update event posters. <br> - Generate/store QR codes. <br> - View/manage entrants on waiting lists. <br> - Set limits for entrants. <br> - Send notifications to entrants. <br> - Select/replace entrants for events. <br> - View selected, cancelled, and final attendees. | - Event <br> - NotificationSys <br> - QRCode <br> - Entrant <br> - Facility |
 | **Admin** | - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images. | - Event <br> - Profile <br> - Image <br> - QRCode <br> - Facility |
 | **User** | - General user class used to implement Entrant, Organizer, and Admin interfaces. <br> - Manage user authentication and registration. <br> - Manage account settings. <br> - Handle device-based identification. <br> - Ensure secure access without usernames/passwords | - Entrant <br> - Organizer <br> - Admin |
