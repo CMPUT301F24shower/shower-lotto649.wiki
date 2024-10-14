@@ -45,6 +45,7 @@
 | **FacilitiesView** | - Display facility loction and number of active events. | - Facility |
 | **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
 | **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
+| **MapView** | - Display map loction of entrants. | - Event <br> - Entrant |
 | **QRCodeScanFragment** | - Interface for scanning QR codes to view event details or sign up. | - QRCode <br> - Event |
 
 ---
