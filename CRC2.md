@@ -20,12 +20,12 @@
 | **EntrantController** | - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update entrant profiles. <br> - Handle QR code scanning for event details. | - Entrant <br> - Event <br> - NotificationSys <br> - QRCode <br> - ProfileView <br> - AddEditProfile <br> - FindEventView <br> - EventView |
 | **OrganizerController** | - Manage event creation, updates, and deletion.<br> - Generate and store event QR codes.<br> - View/manage waiting list and participants.<br> - Send notifications. <br> - Manage organizer profile. | - Event <br> - QRCode <br> - NotificationSys <br> - Organizer <br> - FindEventView <br> - EventView <br> - AddEditEvent <br> - ProfileView <br> - AddEditProfile <br> - WaitingListView|
 | **AdminController** | - Handle administrative tasks like removing events, profiles, and images.<br> - Browse the event and profile lists.<br> - Remove policy-violating content (QR codes, facilities). | - Event <br> - QRCode <br> - Facility <br> - Admin <br> - AdminDashboardView <br> - ProfilesView <br> - ProfileView <br> - AddEditProfileView <br> - FindEventView <br> - AddEditEventView <br> - FacilitiesView <br> - FacilityView <br> - AddEditFacilityView <br> - QRCodeScanView |
-| **EventController** | - Manage event life cycle (create, update, delete). <br> - Manage event details (availibility, join status, selection status) <br> - Handle event posters and waiting lists.<br> - Replace participants if they decline invitations. | - Event <br> - NotificationSys <br> - Entrant <br> - Organizer <br> - FindEventView <br> - EventView <br> - AddEditEventView <br> - FacilityView |
+| **EventController** | - Manage event life cycle (create, update, delete). <br> - Manage event details (availibility, join status, selection status) <br> - Handle event posters and waiting lists.<br> - Replace participants if they decline invitations. <br> - Cancel participant invitations. | - Event <br> - NotificationSys <br> - Entrant <br> - Organizer <br> - FindEventView <br> - EventView <br> - AddEditEventView <br> - FacilityView <br> - ProfileView |
 | **FacilityController** | - Manage facility life (create, update, delete). | - Facility <br> - Organizer <br> - FacilitiesView <br> - FacilityView <br> - AddEditFacilityView|
 | **NotificationController**| - Send notifications for event status (selected, declined, replaced).<br> - Manage notification preferences. <br> - Allow users to opt in/out of receiving notifications. | - NotificationSys <br> - Entrant <br> - Organizer <br> - InvitationResponseFragment |
 | **QRCodeController** | - Generate and manage QR codes for events. <br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode <br> - QRCodeScanView|
 | **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - User <br> - ProfileView <br> - AddEditProfileView|
-| **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment | 
+| **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment |
 | **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer <br> - MapView |
 
 ---
@@ -35,11 +35,10 @@
 | **View** | **Responsibilities** | **Collaborators** |
 |-|-|-|
 | **HomeView**|-|-|
-| **ProfilesView** | - Display profiles. <br> - Allow updating profile details. <br> - Delete profiles. | - Admin <br> - Notification |
-| **ProfileView** | - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers.| - Entrant <br> - Notification |
+| **ProfilesView** | - Display profiles. <br> - Allow updating profile details. <br> - Delete profiles. | - Admin <br> - NotificationSys |
+| **ProfileView** | - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers. | - Entrant <br> - NotificationSys |
 | **AddEditProfileView** | - Display profile details. <br> - Add/Edit profile. <br> - Delete profile. | - Entrant <br> - Organizer |
 | **PhotoSelecterFragment** | - Display pictures for user to choose. | - Entrant <br> - Event |
-| **WaitingListView** | - Display waiting list for events. <br> - Display winners, cancelled, and rejected entrants for events. | - Event <br> - Organizer |
 | **InvitationResponseFragment** | - Display event invitation status.<br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
 | **FindEventView** | - Show a list of users events. <br> - Display event statistics, waiting lists. | - Event <br> - Entrant <br> - Organizer |
 | **EventView** | - Display event details. <br> - Show event poster and description. | - Event <br> - Organizer <br> - QRCode |
