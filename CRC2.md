@@ -48,6 +48,6 @@
 | **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
 | **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
 | **MapView** |- Disply maps of entrant sign-ups  for event | - Event <br> - Entrant <br> - Organizer |
-| **QRCodeScanView** | - Interface for scanning QR codes to view event details or sign up. <br> Display QRCodes for event | - QRCode <br> - Event |
+| **QRCodeScanView** | - Interface for scanning QR codes to view event details or sign up. <br> - Display QRCodes for event | - QRCode <br> - Event |
 
 ---
