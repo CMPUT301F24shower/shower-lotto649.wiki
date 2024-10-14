@@ -26,6 +26,7 @@
 | **QRCodeController** | - Generate and manage QR codes for events. <br> - Store and delete hashed QR codes.<br> - Handle QR code scanning for event sign-up. | - Event <br> - Entrant <br> - QRCode <br> - QRCodeScanFragment|
 | **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - User <br> - ProfileView <br> - AddEditProfileView|
 | **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment | 
+| **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer |
 
 ---
 
@@ -41,13 +42,13 @@
 | **WaitingListView** | - Display waiting list for events. | - Event <br> - Organizer |
 | **InvitationResponseFragment** | - Display event invitation status.<br> - Allow entrants to accept or decline invitations. | - Event <br> - Entrant |
 | **FindEventView** | - Show a list of users events. <br> - Display event statistics, waiting lists. | - Event <br> - Entrant <br> - Organizer |
-| **EventView** | - Display event details. <br> - Show event poster and description. <br> - Maps of entrant sign-ups if organizer for event | - Event <br> - Organizer <br> - QRCode |
+| **EventView** | - Display event details. <br> - Show event poster and description. | - Event <br> - Organizer <br> - QRCode |
 | **AddEditEventView** | - Display event details. <br> - Add/Edit events. <br> - Delete Events. | - Event |
 | **AdminDashboardView** | - Display list of all events, profiles, and images. <br> - Provide interface for removing inappropriate content (events, profiles). | - Event |
 | **FacilitiesView** | - Display facility loction and number of active events. | - Facility |
 | **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
 | **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
-| **MapView** | - Display map loction of entrants. | - Event <br> - Entrant |
+| **MapView** |- Disply maps of entrant sign-ups  for event | - Event <br> - Entrant <br> - Organizer |
 | **QRCodeScanFragment** | - Interface for scanning QR codes to view event details or sign up. | - QRCode <br> - Event |
 
 ---
