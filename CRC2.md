@@ -27,7 +27,7 @@
 | **SecurityController** | - Handle device-based identification and authentication. <br> - Ensure secure access for entrants without needing passwords. | - User <br> - ProfileView <br> - AddEditProfileView|
 | **PhotoSelecterController** | - Handle picture selection for profile/ poster feilds. | - Entrant <br> - Event <br> - PhotoSelecterFragment |
 | **MapController** | - Manage entrants locations in waiting list. <br> - Manage pin actions for map. | - Event <br> - Organizer <br> - MapView |
-| **NavController** | - Manage navigation between views. | - User <br> - HomeView <br> - EventsView <br> - QRCodeScanView <br> - MapView <br> - ProfileView |
+| **NavController** | - Manage navigation between views. | - User <br> - HomeView <br> - EventsView <br> -AdminDashboardView <br> - QRCodeScanView <br> - FacilitiesView <br> - MapView <br> - ProfileView <br> - ProfilesView |
 
 ---
 
@@ -44,7 +44,7 @@
 | **EventsView** | - Show a list of users events. <br> - Display event statistics, waiting lists. | - Event <br> - Entrant <br> - Organizer |
 | **EventView** | - Display event details. <br> - Show event poster and description. | - Event <br> - Organizer <br> - QRCode |
 | **AddEditEventView** | - Display event details. <br> - Add/Edit events. <br> - Delete Events. | - Event |
-| **AdminDashboardView** | - Display list of all events, profiles, and images. <br> - Provide interface for removing inappropriate content (events, profiles). | - Event |
+| **AdminDashboardView** | - Display list of all events, profiles, and images. | - Event <br> - User |
 | **FacilitiesView** | - Display facility loction and number of active events. | - Facility |
 | **FacilityView** | - Display facility details and events. | - Facility <br> - Event |
 | **AddEditFacilityView** | - Display facility details. <br> - Add/Edit facility. <br> - Delete facility. | - Facility |
