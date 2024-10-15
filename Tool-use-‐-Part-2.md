@@ -5,3 +5,5 @@ Vishit: Worked and developed CRC cards with Ohm equally.
 Jason: created and designed UI components, descriptions, and storyboard flows
 
 Isaac: worked on the product backlog and planning out work for Part 3
+
+Gauravdeep: worked on the product backlog and planning out work for Part 3
