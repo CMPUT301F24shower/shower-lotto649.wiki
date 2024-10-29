@@ -16,7 +16,7 @@
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images. | - Event <br> - Profile <br> - Image <br> - QRCode <br> - Facility |
+| - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images. | - Event <br> - User <br> - Image <br> - QRCode <br> - Facility |
 
 ### **User**
 
