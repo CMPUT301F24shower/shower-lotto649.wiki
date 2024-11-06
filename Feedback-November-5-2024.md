@@ -15,3 +15,4 @@ suggestions
 expectations
 - in Wiki, have a document for each week for who worked on which user story, who attended weekly meetings, notes from each week
 - work both on the documentation and the coding, as they are marked equally!
+- make sure to create a Release before the deadline!
