@@ -52,11 +52,11 @@
 
 # **Controllers CRC Cards**
 
-### **EntrantController**
+### **AccountUserController**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update entrant profiles. <br> - Handle QR code scanning for event details. | - Entrant <br> - Event <br> - NotificationSys <br> - QRCode <br> - ProfileView <br> - AddEditDeleteProfile <br> - EventsView <br> - EventView |
+| - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update user profiles. <br> - Handle QR code scanning for event details. | - AbstractController <br> - UserModel <br> - Event <br> - NotificationSys <br> - QRCode <br> - ProfileView <br> - AddEditDeleteProfile <br> - EventsView <br> - EventView |
 
 ### **OrganizerController**
 
