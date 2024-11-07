@@ -1,7 +1,8 @@
 # **Models CRC Cards**
 
-### **Entrant**
+We have not finished coding these sections, although these classes will likely be absorbed into UserModel
 
+### **Entrant**
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Join/leave waiting lists for events. <br> - Manage personal info (name, email, phone, profile picture). <br> - Upload, remove, use deterministic profile picture. <br> - Receive/manage notifications. <br> - Accept/decline invitations. <br> - View event details via QR codes. <br> - Device-based identification. | - Event <br> - NotificationSys <br> - QRCode |
@@ -18,11 +19,11 @@
 |-|-|
 | - Remove inappropriate events, profiles, images, facilities, hashed QR codes. <br> - Browse events, profiles, images. | - Event <br> - User <br> - Image <br> - QRCode <br> - Facility |
 
-### **User**
+### **UserModel**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - General user class used to implement Entrant, Organizer, and Admin interfaces. <br> - Manage user authentication and registration. <br> - Manage account settings. <br> - Handle device-based identification. <br> - Ensure secure access without usernames/passwords | - Entrant <br> - Organizer <br> - Admin |
+| - General user class used to implement Entrant, Organizer, and Admin interfaces. <br> - Manage user authentication and registration. <br> - Manage account settings. <br> - Handle device-based identification. <br> - Ensure secure access without usernames/passwords <br> - Handles saving and updating the user document in firestore | - Entrant <br> - Organizer <br> - Admin <br> - AbstractModel <br> - AccountFragment <br> - AccountUserController <br> - MainActivity |
 
 ### **Event**
 
@@ -56,7 +57,7 @@
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Handle entrant registration and waiting list management. <br> - Accept/decline event invitations. <br> - Update user profiles. <br> - Handle QR code scanning for event details. | - AbstractController <br> - UserModel <br> - Event <br> - NotificationSys <br> - QRCode <br> - ProfileView <br> - AddEditDeleteProfile <br> - EventsView <br> - EventView |
+| - Handles updates the user object coming from user actions on the account screen, including saving the user to Firestore (backend) | - AbstractController <br> - UserModel <br> - AccountFragment |
 
 ### **OrganizerController**
 
@@ -134,11 +135,11 @@
 |-|-|
 | - Display profiles. <br> - Allow updating profile details. | - Admin <br> - NotificationSys |
 
-### **ProfileView**
+### **AccountView**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Display profile information (name, email, phone, profile picture).<br> - Allow updating profile details. <br> - Opt in/out of receiving notifications from organizers. | - Entrant <br> - NotificationSys |
+| - Observes the UserModel, and updates when the model changes <br> - displays the current user info in the editable text fields | - UserModel <br> - AccountFragment <br> - AbstractView |
 
 ### **AddEditDeleteProfileView**
 
@@ -213,3 +214,80 @@
 | - Interface for scanning QR codes to view event details or sign up. <br> - Display QRCodes for event | - QRCode <br> - Event |
 
 ---
+
+# **Activity Classes**
+
+### **MainActivity**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Creates the navigation bar based on the user type given the device ID <br> - Initialize all different fragments | - HomeFragment <br> - CameraFragment <br> - FacilityFragment <br> - AccountFragment <br> - BrowseEventsFragment <br> - BrowseProfilesFragment <br> - BrowseFacilitiesFragment <br> - AdminAndUserFragment |
+
+# **Fragment Classes**
+
+### **HomeFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Displays the users events | - UserModel <br> - Event |
+
+### **CameraFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - User the device camera to scan QR codes | - Event <br> - EventsView |
+
+
+### **FacilityFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for creating and managing a facility (name and address) <br> - Fetch the facility from firestore and populate fields if one exists | - FacilityModel <br> - FacilityView <br> - FacilityController |
+
+### **AccountFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for creating and managing an account (name, email, phone, image) <br> - Fetch the user from firestore and populate the fields if it exists <br> - Provide the user with a way to edit the fields and save the user and image | - UserModel <br> - AccountView <br> - AccountUserModel |
+
+### **AdminAndUserFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for accessing different admin browsing abilities if also an entrant | - UserModel <br> - BrowseEventsFragment <br> - BrowseProfilesFragment <br> - BrowseFacilitiesFragment |
+
+### **BrowseEventsFragment **
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for an admin to browse all events | - Event <br> - MangeEventFragment |
+
+### **BrowseProfilesFragment **
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for admin to browse all profiles | - UserModel <br> - MangeUserFragment |
+
+### **BrowseFacilitiesFragment **
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for admin to browse all facilities | - FaciltyModel <br> - ManageFacilityFragment |
+
+### **ManageFacilityFragment **
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for admin to manage a facility| - FaciltyModel |
+
+### **ManageEventFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for admin to manage an event | - Event |
+
+### **ManageUserFragment**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Screen for admin to manage a user | - UserModel|
