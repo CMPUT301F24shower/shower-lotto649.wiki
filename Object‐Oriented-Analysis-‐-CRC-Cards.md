@@ -1,3 +1,29 @@
+# **Abstract Classes**
+
+### **AbstractController**
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Interface that contains the model it is controlling | - AbstractModel |
+
+### **AbstractModel**
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Interface for managing views that are observing a model <br> - Interface for updating those views | - AbstractView |
+
+### **AbstractObservable**
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Interface for the observer pattern to be observed | - AbstractObserver |
+### **AbstractObserver**
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Interface for the observer pattern to observe | - AbstractObservable |
+
+### **AbstractView**
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Interface to observe a specific model | - AbstractModel |
+
 # **Models CRC Cards**
 
 We have not finished coding these sections, although these classes will likely be absorbed into UserModel
@@ -248,7 +274,7 @@ We have not finished coding these sections, although these classes will likely b
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
-| - Screen for creating and managing an account (name, email, phone, image) <br> - Fetch the user from firestore and populate the fields if it exists <br> - Provide the user with a way to edit the fields and save the user and image | - UserModel <br> - AccountView <br> - AccountUserModel |
+| - Screen for creating and managing an account (name, email, phone, image) <br> - Fetch the user from firestore and populate the fields if it exists <br> - Provide the user with a way to edit the fields and save the user and image | - UserModel <br> - AccountView <br> - AccountUserModel <br> - FirebaseStorageHelper |
 
 ### **AdminAndUserFragment**
 
@@ -256,25 +282,25 @@ We have not finished coding these sections, although these classes will likely b
 |-|-|
 | - Screen for accessing different admin browsing abilities if also an entrant | - UserModel <br> - BrowseEventsFragment <br> - BrowseProfilesFragment <br> - BrowseFacilitiesFragment |
 
-### **BrowseEventsFragment **
+### **BrowseEventsFragment**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Screen for an admin to browse all events | - Event <br> - MangeEventFragment |
 
-### **BrowseProfilesFragment **
+### **BrowseProfilesFragment**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Screen for admin to browse all profiles | - UserModel <br> - MangeUserFragment |
 
-### **BrowseFacilitiesFragment **
+### **BrowseFacilitiesFragment**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Screen for admin to browse all facilities | - FaciltyModel <br> - ManageFacilityFragment |
 
-### **ManageFacilityFragment **
+### **ManageFacilityFragment**
 
 | **Responsibilities** | **Collaborators** |
 |-|-|
@@ -291,3 +317,10 @@ We have not finished coding these sections, although these classes will likely b
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Screen for admin to manage a user | - UserModel|
+
+# **Other Classes**
+### **FirebaseStorageHelper**
+
+| **Responsibilities** | **Collaborators** |
+|-|-|
+| - Upload an image to firebase | -  |
