@@ -5,5 +5,5 @@
 - [X] Vishit Soni- vishit
 - [X] Ohm Panchal- opanchal
 ## Takeaways:
-# We assigned work between everyone based on each person's schedule as this was a busy midterm week/month.
+- We assigned work between everyone based on each person's schedule as this was a busy midterm week/month.
 
