@@ -11,6 +11,8 @@
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 3. [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Object‐Oriented-Analysis-‐-CRC-Cards)
 4. [Tool Use - Part 2](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Tool-use-‐-Part-2)
+## Project Part 3 Deliverables
+1. [UML](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/UML-‐-Part-3)
 
 ## Other pages
 1. [Design Decision](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Design-Decisions)
