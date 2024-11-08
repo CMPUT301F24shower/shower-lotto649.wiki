@@ -118,3 +118,31 @@
   - Functional UI for Events, Facilities, and Account pages, especially for organizers.
 
 ---
+
+# Questions to Ask TA
+- **Does the UML diagram need to cover the entire project or only the completed parts?**
+  - *Answer: Only the completed parts.*
+- **Are UI test cases required for this part?**
+  - *Answer: Yes.*
+
+---
+
+# Suggestions
+- Provide feedback for incorrect inputs (e.g., "Please enter a valid email address").
+- Update the facility icon on the navigation bar.
+- Include a "Create a Facility" option if the user does not have one.
+- Ensure the QR code is not generated when event information is incomplete.
+- Change "Event Details" to "Create an Event."
+- Allow users to upload a banner for the event.
+- Mark required fields, displaying an error message if left blank.
+- Rename the "Save" button to "Create" for event creation.
+
+---
+
+# Expectations
+- Maintain a weekly document in the Wiki detailing:
+  - Assigned user stories per person,
+  - Meeting attendance,
+  - Weekly notes and updates.
+- Balance work between documentation and coding, as both are equally graded.
+- Ensure a Release is created before the deadline.
