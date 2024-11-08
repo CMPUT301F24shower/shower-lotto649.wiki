@@ -13,6 +13,7 @@
 4. [Tool Use - Part 2](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Tool-use-‐-Part-2)
 ## Project Part 3 Deliverables
 1. [UML](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/UML-‐-Part-3)
+2. [Sprint Planning](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Project-Part-3:-Sprint-Planning-Meetings-and-Reviews)
 
 ## Other pages
 1. [Design Decision](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Design-Decisions)
