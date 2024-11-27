@@ -54,3 +54,10 @@
   - 
 
 ---
+
+## November 26 Meeting Notes
+- Need a slideshow for the final presentation, with an introduction, background and basic overview of the app.
+- Force users to create an account before doing anything else
+- Look for best order to display user stories during presentation
+- Make sure to prepare for Q&A session
+- **Don't be late to presentation**
