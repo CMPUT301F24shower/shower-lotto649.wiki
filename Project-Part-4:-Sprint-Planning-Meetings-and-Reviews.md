@@ -63,3 +63,4 @@
 - **Don't be late to presentation**
 - Change app logo
 - Customize UI (background, text display, etc)
+- Get rid of camera screen
