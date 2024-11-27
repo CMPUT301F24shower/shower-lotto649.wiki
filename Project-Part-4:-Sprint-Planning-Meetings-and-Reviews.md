@@ -61,3 +61,5 @@
 - Look for best order to display user stories during presentation
 - Make sure to prepare for Q&A session
 - **Don't be late to presentation**
+- Change app logo
+- Customize UI (background, text display, etc)
