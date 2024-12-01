@@ -138,8 +138,6 @@
 |-|-|
 | - Observe `FacilityModel` for changes. <br> - Update the `FacilityFragment` with facility details whenever the model changes. | - FacilityModel <br> - FacilityFragment |
 
-___
-
 ## **Fragment CRC Cards**
 
 ### **AccountFragment**
@@ -273,8 +271,6 @@ ___
 | **Responsibilities** | **Collaborators** |
 |-|-|
 | - Display the detailed profile of a winner. <br> - Allow removal of the winner from the list. <br> - Fetch user details and roles from Firestore. | - UserModel <br> - FirebaseFirestore |
-
-___
 
 ## **ArrayAdapter CRC Cards**
 
