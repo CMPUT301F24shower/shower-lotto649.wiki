@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/af5e3864-3c01-42fc-acd4-6626fe025a19)
+![lotto649_PART4UML-UML PART 4](https://github.com/user-attachments/assets/e1cd6e48-f9a7-417e-b4c5-285c2f3dbafe)
 
 
 ![lotto](https://github.com/user-attachments/assets/120fd3cf-19e2-4860-9ef9-018e67badf31)
