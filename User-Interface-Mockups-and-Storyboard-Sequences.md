@@ -1,17 +1,6 @@
 # User Interface Layout
-![image](https://github.com/user-attachments/assets/6331a5d5-d426-4721-882a-1d7e10e16fd9)
-![image](https://github.com/user-attachments/assets/3041496f-e6e0-4635-902f-5d8ecf324a79)
-![image](https://github.com/user-attachments/assets/fad4a4b1-4fe0-4688-bea2-25769cf7fc97)
-![image](https://github.com/user-attachments/assets/627c6622-03ff-4157-9a4c-04b6952c23f4)
-![image](https://github.com/user-attachments/assets/211253e4-bef6-4638-a65e-9d17c391b543)
-![image](https://github.com/user-attachments/assets/58c262f1-bd20-4a64-af1c-a4ab6c3b1311)
-![image](https://github.com/user-attachments/assets/49cc6e23-64bf-471d-950b-7244ae91d30c)
-![image](https://github.com/user-attachments/assets/41a9b2b7-fdc0-4a98-8118-095bbaf036a3)
-![image](https://github.com/user-attachments/assets/7b12f6dc-2743-40d5-a8ec-33dcff84cc4a)
-![image](https://github.com/user-attachments/assets/9549aafb-f42a-41bf-b143-8a172c8fb165)
-![image](https://github.com/user-attachments/assets/0996338c-4fab-476b-8f96-235158cd1873)
 
-# User Interface Pt 4 placeholder
+![image](https://github.com/user-attachments/assets/3041496f-e6e0-4635-902f-5d8ecf324a79)
 
 <img width="904" alt="entrant 1" src="https://github.com/user-attachments/assets/59a6b4d8-9c6b-4f8c-8790-f964d5dbfbe5">
 <img width="693" alt="entrant 2" src="https://github.com/user-attachments/assets/27876551-bc83-4378-839f-c5b30de37741">
