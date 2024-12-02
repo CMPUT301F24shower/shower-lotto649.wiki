@@ -10,11 +10,11 @@
 
 ## Suggestions and Bugs
 - Make the app more Punchy
-###ACCOUNT
+### ACCOUNT
 - If you don't save the image and press remove image, the app crashes.
 - Change the remove image button to purple when it can be removed, and not purple when it shouldn't
 - Hidden buttons when you can't use buttons
-###EVENTS/QR
+### EVENTS/QR
 - QR code shows up when u edit the event
 - Ui needs to show geo-location when u display events
 - Make all incomplete sections red at the same time.
@@ -23,10 +23,10 @@
 - Change names so they are clear to what you mean
 - When you edit change the create button to the save button
 - Same QR code when you create no matter what.
-###Facility
-###Suggestions: 
+### Facility
+### Suggestions: 
 - have address required
-###Admin
+### Admin
 - Add a return button for all tabs
 - When you remove facility also remove all the events associated with those facility, ALSO send notifications to the users that the facility not available.
 - Fix remove qr code from event
