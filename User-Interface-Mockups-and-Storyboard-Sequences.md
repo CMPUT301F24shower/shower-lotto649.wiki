@@ -15,6 +15,20 @@
 ![image](https://github.com/user-attachments/assets/9549aafb-f42a-41bf-b143-8a172c8fb165)
 ![image](https://github.com/user-attachments/assets/0996338c-4fab-476b-8f96-235158cd1873)
 
+# User Interface Pt 4 placeholder
+
+<img width="904" alt="entrant 1" src="https://github.com/user-attachments/assets/59a6b4d8-9c6b-4f8c-8790-f964d5dbfbe5">
+<img width="693" alt="entrant 2" src="https://github.com/user-attachments/assets/27876551-bc83-4378-839f-c5b30de37741">
+<img width="585" alt="entrant 3" src="https://github.com/user-attachments/assets/e5bd8470-c1ee-423a-bbc0-4fab76509d24">
+<img width="666" alt="organizer 1" src="https://github.com/user-attachments/assets/eade53ba-babd-4e52-af75-0ef70497d070">
+<img width="766" alt="organizer 2" src="https://github.com/user-attachments/assets/4fcb0f59-6d5a-4266-b379-d56915f837b4">
+<img width="523" alt="organizer 3" src="https://github.com/user-attachments/assets/12a3c450-b14b-4311-9af0-5775ecc0c498">
+<img width="496" alt="organizer 4" src="https://github.com/user-attachments/assets/59e16c36-ac79-49fc-ae94-43dfb055aee9">
+<img width="725" alt="organizer 5" src="https://github.com/user-attachments/assets/015dfdda-c164-4806-ad58-f17fc6bf8685">
+<img width="795" alt="organzier 6" src="https://github.com/user-attachments/assets/ef6e107a-33a4-4568-8849-1b64cd9d77db">
+<img width="645" alt="admin 1" src="https://github.com/user-attachments/assets/8e7fb4e2-fe60-4137-ac73-15e8a7b60abc">
+<img width="872" alt="admin 2" src="https://github.com/user-attachments/assets/2a5b26ae-f394-48dc-b688-c6b50722436c">
+
 
 # Storyboards
 ![image](https://github.com/user-attachments/assets/eef1884b-7aa8-4ede-8bbc-769e6b287e8c)
