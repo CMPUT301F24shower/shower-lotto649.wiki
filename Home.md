@@ -17,5 +17,6 @@
 ## Project Part 4 Deliverables
 1. [UML](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/UML-‐-Part-4)
 2. [Sprint Planning](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Project-Part-4:-Sprint-Planning-Meetings-and-Reviews)
+3. [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Object‐Oriented-Analysis-‐-CRC-Cards-‐-Part-4)
 ## Other pages
 1. [Design Decision](https://github.com/CMPUT301F24shower/shower-lotto649/wiki/Design-Decisions)
