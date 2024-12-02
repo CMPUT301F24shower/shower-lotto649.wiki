@@ -16,14 +16,16 @@
 
 
 # Storyboards
-![image](https://github.com/user-attachments/assets/eef1884b-7aa8-4ede-8bbc-769e6b287e8c)
-![image](https://github.com/user-attachments/assets/479d1061-0501-4aa0-9f6f-7a6d5227e8da)
-![image](https://github.com/user-attachments/assets/19ddde73-d7ca-4aca-a224-0796719041c7)
-![image](https://github.com/user-attachments/assets/0cde97b8-9714-4c5f-ab37-666158d0e99b)
-![image](https://github.com/user-attachments/assets/f003ff01-d727-4408-96ee-50419b10ad81)
-![image](https://github.com/user-attachments/assets/61732070-c147-4ce3-a95d-22ccc91de048)
+<img width="579" alt="Storyboard 1" src="https://github.com/user-attachments/assets/cdc5730e-634b-4280-9e04-e8c8f9805fa2">
+<img width="792" alt="Storyboard 2" src="https://github.com/user-attachments/assets/8c767f91-f05e-470e-9f38-f7c37ebbe137">
+<img width="1142" alt="Storyboard 3" src="https://github.com/user-attachments/assets/20126bc6-dcbf-4265-a90d-752e933e854c">
+<img width="964" alt="Storyboard 4" src="https://github.com/user-attachments/assets/a4895f5b-bd86-479f-b67b-e30ad7f64dba">
+<img width="711" alt="Storyboard 5" src="https://github.com/user-attachments/assets/480e8e65-37ae-41a1-a663-60a61661285d">
+<img width="873" alt="Storyboard 6" src="https://github.com/user-attachments/assets/2635908e-1f32-431e-b794-d9a0d6dcd0f4">
+<img width="395" alt="Storyboard 7" src="https://github.com/user-attachments/assets/e81dd3b2-5dfe-4248-944c-8e50abcc0b87">
+
+
 ![image](https://github.com/user-attachments/assets/d78fd7bb-4cf0-412a-905a-147a45fb6867)
 ![image](https://github.com/user-attachments/assets/783a7ca6-1c5d-42c7-afe6-52cb50e2c346)
-![image](https://github.com/user-attachments/assets/73a8b2fc-bda7-419f-a085-4c7e5adc0fe2)
-![image](https://github.com/user-attachments/assets/a798d450-9a9a-42ca-baeb-f4cbcb66e76f)
+
 
