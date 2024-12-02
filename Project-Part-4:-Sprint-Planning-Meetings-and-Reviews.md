@@ -31,6 +31,17 @@
 - When you remove facility also remove all the events associated with those facility, ALSO send notifications to the users that the facility not available.
 - Fix remove qr code from event
 
+# Sprint 6: November 26 - December 2, 2024
+## Suggestions and Bugs
+- Need a slideshow for the final presentation, with an introduction, background and basic overview of the app.
+- Force users to create an account before doing anything else
+- Look for best order to display user stories during presentation
+- Make sure to prepare for Q&A session
+- **Don't be late to presentation**
+- Change app logo
+- Customize UI (background, text display, etc)
+- Get rid of camera screen
+
 ## Planning Meeting
 ### User Stories Planned and Assigned (with Estimated Time Allocation)
 - **Isaac**: (estimated time: 2 hours)
@@ -54,13 +65,3 @@
   - 
 
 ---
-
-## November 26 Meeting Notes
-- Need a slideshow for the final presentation, with an introduction, background and basic overview of the app.
-- Force users to create an account before doing anything else
-- Look for best order to display user stories during presentation
-- Make sure to prepare for Q&A session
-- **Don't be late to presentation**
-- Change app logo
-- Customize UI (background, text display, etc)
-- Get rid of camera screen
