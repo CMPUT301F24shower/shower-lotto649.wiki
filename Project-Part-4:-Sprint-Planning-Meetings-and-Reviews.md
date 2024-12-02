@@ -52,20 +52,17 @@
 
 ## Sprint Retrospective
 - **What went well?**
-  - **Team Collaboration:** There were numerous commits made to the repository, indicating active participation and consistent progress.
-  - **Feature Completion:** Many pull requests were merged, suggesting that the team was able to complete tasks and integrate them into the main project effectively.
-
+  - Team Collaboration: There were numerous commits made to the repository, indicating active participation and consistent progress.
+  - Feature Completion: Many pull requests were merged, suggesting that the team was able to complete tasks and integrate them into the main project effectively.
 - **What could be improved?**
-  - **Task Distribution:** While some team members made multiple contributions, it's important to ensure that all team members are equally engaged and contributing to the project.
-  - **Code Review and Testing:** To ensure quality and minimize bugs, more focus could be placed on reviewing and testing the code thoroughly before merging pull requests.
+  - Task Distribution: While some team members made multiple contributions, it's important to ensure that all team members are equally engaged and contributing to the project.
+  - Code Review and Testing: To ensure quality and minimize bugs, more focus could be placed on reviewing and testing the code thoroughly before merging pull requests.
 
 ## Sprint Review
 - **Completed Work**
   - Multiple features and fixes were committed as shown in the commit logs. These include bug fixes, new feature additions, and system enhancements.
-
 - **Unfinished Work**
   - There are no specific mentions of unfinished tasks in the commit logs, but any features or issues not linked to a closed pull request could be considered unfinished.
-
 - **Current System Status**
   - The system seems to be in a stable state with continuous integration and deployment actions taking place, as indicated by successful pull requests and commits focusing on system enhancements and bug fixes.
 
