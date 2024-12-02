@@ -25,7 +25,7 @@
 <img width="395" alt="Storyboard 7" src="https://github.com/user-attachments/assets/e81dd3b2-5dfe-4248-944c-8e50abcc0b87">
 
 
-![image](https://github.com/user-attachments/assets/d78fd7bb-4cf0-412a-905a-147a45fb6867)
-![image](https://github.com/user-attachments/assets/783a7ca6-1c5d-42c7-afe6-52cb50e2c346)
+![image](https://github.com/user-attachments/assets/f436064d-62ba-45b5-987d-60f3ed3167a2)
+![image](https://github.com/user-attachments/assets/3deb27b6-e3c0-4caf-993f-fe6a37061cdf)
 
 
