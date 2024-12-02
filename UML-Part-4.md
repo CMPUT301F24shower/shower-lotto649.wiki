@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/d002dcab-6a2d-45a6-bdff-ccb1051e87ea)
+![lotto](https://github.com/user-attachments/assets/120fd3cf-19e2-4860-9ef9-018e67badf31)
