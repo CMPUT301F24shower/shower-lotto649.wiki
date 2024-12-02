@@ -1,8 +1,4 @@
 # User Interface Layout
-![image](https://github.com/user-attachments/assets/b4f9e2a1-e4c8-4319-806b-141d0dba55c4)
-![image](https://github.com/user-attachments/assets/60dbf1a0-f3d4-42e8-b54a-05f2f6186fa9)
-![image](https://github.com/user-attachments/assets/27fde54c-2b4d-4106-af5d-e4291e811c3e)
-![image](https://github.com/user-attachments/assets/117e94d2-aa49-4699-9f54-caa98d7f4198)
 ![image](https://github.com/user-attachments/assets/6331a5d5-d426-4721-882a-1d7e10e16fd9)
 ![image](https://github.com/user-attachments/assets/3041496f-e6e0-4635-902f-5d8ecf324a79)
 ![image](https://github.com/user-attachments/assets/fad4a4b1-4fe0-4688-bea2-25769cf7fc97)
